@@ -1,3 +1,5 @@
+## Synthetic Persona Overview
+
 ### Purpose
 
 The PACIO Sample Data Depot uses synthetic personas to support reusable, realistic FHIR examples across PACIO implementation guides, testing events, and Connectathon scenarios. This page summarizes the synthetic personas, persona keys, core resource ids, and synthetic identifiers used in the sample data.
@@ -5,6 +7,15 @@ The PACIO Sample Data Depot uses synthetic personas to support reusable, realist
 The values listed on this page are synthetic and intended for sample data only. Do not use identifiers known to belong to a real person or organization.
 
 > **Contributor note:** Before creating or updating sample data, review the [Examples Style Guide](style_guide.html), [Synthetic Persona Overview](synthetic_personas.html), and [AI-Assisted Contributor Guidance](ai_assisted_contributor_guidance.html) if appropriate. Contributors should make minimal changes to existing sample data and avoid broad cleanup, unrelated renaming, reformatting, duplicate narrative content, or clinical rewrites to existing data unless specifically requested.
+
+### Synthetic Persona Summary
+
+| Display Name | Resource Type | Resource Id | Persona Key | SSN | MBI | NPI | Notes |
+|---|---|---|---|---|---|---|---|
+| Betsy Smith-Johnson | Patient | `patient-betsySmith-Johnson-01` | `bsj01` | `123-45-0001` | `1X00XX2AC34` |  | Primary patient persona |
+| Anita M. Chu | Practitioner | `practitioner-anitaMChu-01` | `amc01` |  |  | `1230004560` | Provider persona |
+
+\[Comment: need to pull all identifiers for all current patients and practitioners.] 
 
 ### Identifier Rules Summary
 
@@ -21,7 +32,8 @@ Update this page whenever a new synthetic persona or synthetic identifier is add
 
 This page is not intended to list shared Organization or Location resources. Organization and Location examples should be tracked through the Sample Data Resource Map or related infrastructure documentation unless the team later decides to add a dedicated shared infrastructure inventory.
 
-### Current Cleanup Notes
+### Current 
+Cleanup Notes
 
 The tables below intentionally preserves current sample data decisions and flags cleanup items for future review. Current decisions include:
 
