@@ -57,6 +57,7 @@ menu:
     Sample Data Resource Map: artifacts_grouping.html
   Storyboard:
     Betsy Smith-Johnson: pacio_persona_betsySmithJohnson.html
+    Wilma Marina: pacio_persona_wilmaMarina.html
   Guidance and Examples:
     Synthetic Persona Overview: synthetic_personas.html
     PROMIS-10 QR to Observation Conversion: promis10_qr_observation_conversion.html
@@ -80,6 +81,10 @@ pages:
     title: AI-Assisted Contributor Guidance
   style_guide.md:
     title: Examples Style Guide
+  pacio_persona_betsySmithJohnson.md:
+    title: Betsy Smith-Johnson - Stroke Use Case
+  pacio_persona_wilmaMarina.md:
+    title: Wilma Marina - Pressure Ulcer Use Case
   release_notes.md:
     title: Release Notes
   downloads.md:
