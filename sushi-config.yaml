@@ -71,8 +71,6 @@ pages:
     title: PACIO Sample Data Repository
   artifacts_grouping.md:
     title: Sample Data Resource Map
-  pacio_persona_betsySmithJohnson.md:
-    title: Betsy Smith-Johnson - Home Health to Emergency Department
   synthetic_personas.md:
     title: Synthetic Persona Overview
   promis10_qr_observation_conversion.md:
